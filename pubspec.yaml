@@ -1,0 +1,41 @@
+name: hidden_amount
+description: >-
+  Hides balances until someone taps them, one by one or all at once with an eye button. Hidden amounts are kept from
+  screen readers too.
+version: 0.1.0
+homepage: https://github.com/edura-labs/hidden_amount
+repository: https://github.com/edura-labs/hidden_amount
+issue_tracker: https://github.com/edura-labs/hidden_amount/issues
+topics:
+  - privacy
+  - finance
+  - text
+  - security
+  - ui
+
+screenshots:
+  - description: An eye button shows and hides all amounts of a wallet, and a card number hides again by itself.
+    path: doc/dots_light.webp
+  - description: Blurred amounts that are shown and hidden together.
+    path: doc/blur_light.webp
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ">=5.0.0 <7.0.0"
+  flutter_test:
+    sdk: flutter
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
